@@ -1,4 +1,4 @@
-# 👋 Bonjour, je suis Mariame SOUARÉ
+#  Bonjour, je suis Mariame SOUARÉ
 
 <div align="center">
 
@@ -45,7 +45,7 @@ My goal is to transform data into meaningful insights that support better busine
 
 ---
 
-# 🎓 Formation
+#  Formation
 
 ## Master 1 — Stratégies Économiques, Numérique et Données (CNAM)
 
@@ -62,7 +62,7 @@ My goal is to transform data into meaningful insights that support better busine
 
 ---
 
-# 💼 Expérience professionnelle
+#  Expérience professionnelle
 
 ## Développeuse Web — AALIA.TECH
 
@@ -81,7 +81,7 @@ Startup développant une application permettant d'améliorer la communication en
 
 # 🚀 Projets
 
-## 📊 Sales Performance Dashboard (Excel)
+##  Sales Performance Dashboard (Excel)
 
 ✔ Nettoyage des données
 
@@ -97,25 +97,25 @@ Startup développant une application permettant d'améliorer la communication en
 
 ---
 
-## 🚚 Logistics Dashboard (Excel)
+/* ##  Logistics Dashboard (Excel )*/
 
-✔ Analyse logistique
+/* ✔ Analyse logistique*/
 
-✔ Coût des expéditions
+/* ✔ Coût des expéditions*/
 
-✔ Délais de livraison
+/* ✔ Délais de livraison */
 
-✔ Performance opérationnelle
+/* ✔ Performance opérationnelle */
 
 ---
 
-## 📈 HR Analytics Dashboard *(À venir)*
+##  HR Analytics Dashboard *(À venir)*
 
 Employee performance analysis and HR KPIs.
 
 ---
 
-## 📈 Power BI Dashboards *(À venir)*
+##  Power BI Dashboards *(À venir)*
 
 Création de tableaux de bord interactifs.
 
@@ -127,7 +127,7 @@ Analyse de bases de données et reporting.
 
 ---
 
-# 🛠 Compétences
+#  Compétences
 
 ### Data Analytics
 
@@ -179,7 +179,7 @@ Analyse de bases de données et reporting.
 
 ---
 
-# 🌱 En apprentissage
+#  En apprentissage
 
 - Python for Data Analysis
 - SQL avancé
@@ -190,35 +190,35 @@ Analyse de bases de données et reporting.
 
 ---
 
-# 📂 Ce que vous trouverez sur ce GitHub
+#  Ce que vous trouverez sur ce GitHub
 
-📊 Dashboards Excel
+ Dashboards Excel
 
-📈 Dashboards Power BI
+ Dashboards Power BI
 
-🐍 Analyses de données Python
+ Analyses de données Python
 
 🗄 Requêtes SQL
 
-📉 Visualisations de données
+ Visualisations de données
 
-📚 Projets académiques
+ Projets académiques
 
-📄 Documentation technique
+ Documentation technique
 
 ---
 
-# 📫 Me contacter
+#  Me contacter
 
-📧 **Email**
+ **Email**
 
 **swaray.kmariame@gmail.com**
 
-💼 **LinkedIn**
+ **LinkedIn**
 
 https://www.linkedin.com/in/mariame-souare/
 
-🌐 **Portfolio**
+ **Portfolio**
 
 https://souaremaria.github.io/
 
