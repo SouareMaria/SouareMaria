@@ -97,18 +97,6 @@ Startup développant une application permettant d'améliorer la communication en
 
 ---
 
-/* ##  Logistics Dashboard (Excel )*/
-
-/* ✔ Analyse logistique*/
-
-/* ✔ Coût des expéditions*/
-
-/* ✔ Délais de livraison */
-
-/* ✔ Performance opérationnelle */
-
----
-
 ##  HR Analytics Dashboard *(À venir)*
 
 Employee performance analysis and HR KPIs.
