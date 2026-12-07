@@ -79,7 +79,7 @@ Startup développant une application permettant d'améliorer la communication en
 
 ---
 
-# 🚀 Projets
+#  Projets
 
 ##  Sales Performance Dashboard (Excel)
 
