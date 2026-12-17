@@ -52,79 +52,9 @@ https://souaremaria.github.io/
 
 ---
 
-#  Formation
+#  Compétences Techniques 
 
-## Master 1 — Stratégies Économiques, Numérique et Données (CNAM)
-
-### Enseignements principaux
-
-- Statistiques avec **R & SAS**
-- Data Mining (SAS)
-- Datavisualisation
-- Études de marché
-- Théorie des jeux
-- Économie numérique
-- Analyse stratégique
-- Management des organisations
-
----
-
-#  Expérience professionnelle
-
-## Développeuse Web — AALIA.TECH
-
-Startup développant une application permettant d'améliorer la communication entre les patients et les professionnels de santé ne parlant pas la même langue.
-
-### Missions
-
-- Développement d'interfaces avec React
-- Refonte d'une application web
-- Amélioration de l'expérience utilisateur
-- Tests fonctionnels
-- Correction d'anomalies
-- Travail en méthode Agile (Scrum)
-
----
-
-#  Projets
-
-##  Sales Performance Dashboard (Excel)
-
-✔ Nettoyage des données
-
-✔ Tableaux Croisés Dynamiques
-
-✔ Power Query
-
-✔ KPIs
-
-✔ Dashboard interactif
-
-✔ Recommandations stratégiques
-
----
-
-##  HR Analytics Dashboard *(À venir)*
-
-Employee performance analysis and HR KPIs.
-
----
-
-##  Power BI Dashboards *(À venir)*
-
-Création de tableaux de bord interactifs.
-
----
-
-## 🗄 SQL Projects *(À venir)*
-
-Analyse de bases de données et reporting.
-
----
-
-#  Compétences
-
-### Data Analytics
+### Data Analytics & BI
 
 <p>
 
@@ -141,22 +71,9 @@ Analyse de bases de données et reporting.
 <img src="https://img.shields.io/badge/SAS-0066CC?style=flat">
 
 </p>
-
 ---
 
-### Business Intelligence
-
-- Dashboard Design
-- Data Visualization
-- Data Cleaning
-- KPI Analysis
-- Reporting
-- Business Analysis
-- Market Intelligence
-
----
-
-### Développement
+### Développement & Versioning
 
 <p>
 
@@ -172,34 +89,11 @@ Analyse de bases de données et reporting.
 
 </p>
 
----
+#  Formation & Expérience Clés
 
-#  En apprentissage
-
-- Python for Data Analysis
-- SQL avancé
-- Power BI
-- Machine Learning
-- Business Intelligence
-- Market Intelligence
-
----
-
-#  Ce que vous trouverez sur ce GitHub
-
- Dashboards Excel
-
- Dashboards Power BI
-
- Analyses de données Python
-
-🗄 Requêtes SQL
-
- Visualisations de données
-
- Projets académiques
-
- Documentation technique
+**. Master 2 — Stratégies Économiques, Numérique et Données (SEND)** -- CNAM (En cours)
+**.Titre Professionnel Conceptrice Développeuse D'Applications Web (Bac+3)** -- Stage Développeuse Web chez AALIA.TECH
+**. Licence Ressources Humaines** -- Expérience Assistante de Direction chez HADICO
 
 ---
 
