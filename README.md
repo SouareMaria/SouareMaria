@@ -24,24 +24,31 @@
 ---
 
 # 🇫🇷 À propos de moi
+Actuellement étudiante en **Master 2 Stratégies Économiques, Numérique et Données (SEND)** au CNAM, je recherche un **stage de mois en Data Analysis / Business Intelligence**.
 
-Passionnée par **l'analyse de données**, la **Business Intelligence** et **l'intelligence économique**, je développe mes compétences à travers des projets concrets en **Excel, SQL, Power BI, Python, R et SAS**.
+Mon parcours réunit trois expertises complémentaires au service de la donnée : 
 
-Diplômée d'un **Master 1 Stratégies Économiques, Numérique et Données (SEND)** au CNAM, je construis progressivement mon expertise en réalisant des projets de Data Analytics et de Business Intelligence.
+**. Compréhension Métier (Licence RH):** Analyse des enjeux humains et opérationnels, pilotage des KPI et accompagnement des équipes.
 
-Mon objectif est de transformer des données en informations utiles afin d'aider les organisations à prendre des décisions éclairées.
+**. Culture Technique (Conceptrice Développeuse d'Applications Web):** Maîtrise de l'architecture des bases de données, manipulation d'API, contrôle qualité et rigueur du code.
 
-J'accorde une grande importance à la qualité des analyses, à la visualisation des données et à la compréhension des enjeux métiers derrière les chiffres.
+**. Analyse & Décision (Master 2 Data) :** Extraction, nettoyage et modélisation des données sous **SQL, Excel (Power Query)** et restitution visuelle sous **Power BI.**
 
----
+--- 
 
-# 🇬🇧 About Me
+# Mes Projets Data & BI
+**. Sales Performance Dashboard (Excel 365 & Power Query)** -- Terminé
+Analyse des ventes et des marges par région et catégories (Superstore), nettoyage automatisé via Power Query et création d'un tableau de bord Interactif.
+**. Automatisation des Rapports de Ventes (SQL/Chinook)** -- Terminé
+Exploration d'une base relationnelle (11 tables), requêtes d'agrégation et création de vues SQL pour analyser le chiffre d'affaires par pays, agent et artiste.
 
-I am passionate about **Data Analytics**, **Business Intelligence**, and **Market Intelligence**.
+**. People Analytics : Turnover & Équité Salariale (PostgreSQL & Power BI)** -- En cours
+Audit qualité d'une base RH, création de vues SQL et conception d'un tableau de bord décisionnel sous Power BI.
 
-I completed a **Master's Degree (M1) in Economic Strategies, Digital Technologies & Data** and continuously strengthen my skills through hands-on projects using **Excel, SQL, Power BI, Python, R and SAS**.
 
-My goal is to transform data into meaningful insights that support better business decisions.
+Voir tout mes projets en détail sur mon Portfolio
+
+https://souaremaria.github.io/
 
 ---
 
