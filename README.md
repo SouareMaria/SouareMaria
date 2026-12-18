@@ -39,12 +39,15 @@ Mon parcours réunit trois expertises complémentaires au service de la donnée 
 # Mes Projets Data & BI
 
 **Sales Performance Dashboard (Excel 365 & Power Query)** -- Terminé
+
 Analyse des ventes et des marges par région et catégories (Superstore), nettoyage automatisé via Power Query et création d'un tableau de bord Interactif.
 
-**Automatisation des Rapports de Ventes (SQL/Chinook)** -- Terminé
+**Automatisation des Rapports de Ventes (SQL/Chinook)** -- Terminé   
+
 Exploration d'une base relationnelle (11 tables), requêtes d'agrégation et création de vues SQL pour analyser le chiffre d'affaires par pays, agent et artiste.
 
 **People Analytics : Turnover & Équité Salariale (PostgreSQL & Power BI)** -- En cours
+
 Audit qualité d'une base RH, création de vues SQL et conception d'un tableau de bord décisionnel sous Power BI.
 
 
