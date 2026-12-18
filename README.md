@@ -28,21 +28,23 @@ Actuellement étudiante en **Master 2 Stratégies Économiques, Numérique et Do
 
 Mon parcours réunit trois expertises complémentaires au service de la donnée : 
 
-**. Compréhension Métier (Licence RH):** Analyse des enjeux humains et opérationnels, pilotage des KPI et accompagnement des équipes.
+**Compréhension Métier (Licence RH):** Analyse des enjeux humains et opérationnels, pilotage des KPI et accompagnement des équipes.
 
-**. Culture Technique (Conceptrice Développeuse d'Applications Web):** Maîtrise de l'architecture des bases de données, manipulation d'API, contrôle qualité et rigueur du code.
+**Culture Technique (Conceptrice Développeuse d'Applications Web):** Maîtrise de l'architecture des bases de données, manipulation d'API, contrôle qualité et rigueur du code.
 
-**. Analyse & Décision (Master 2 Data) :** Extraction, nettoyage et modélisation des données sous **SQL, Excel (Power Query)** et restitution visuelle sous **Power BI.**
+**Analyse & Décision (Master 2 Data) :** Extraction, nettoyage et modélisation des données sous **SQL, Excel (Power Query)** et restitution visuelle sous **Power BI.**
 
 --- 
 
 # Mes Projets Data & BI
-**. Sales Performance Dashboard (Excel 365 & Power Query)** -- Terminé
+
+**Sales Performance Dashboard (Excel 365 & Power Query)** -- Terminé
 Analyse des ventes et des marges par région et catégories (Superstore), nettoyage automatisé via Power Query et création d'un tableau de bord Interactif.
-**. Automatisation des Rapports de Ventes (SQL/Chinook)** -- Terminé
+
+**Automatisation des Rapports de Ventes (SQL/Chinook)** -- Terminé
 Exploration d'une base relationnelle (11 tables), requêtes d'agrégation et création de vues SQL pour analyser le chiffre d'affaires par pays, agent et artiste.
 
-**. People Analytics : Turnover & Équité Salariale (PostgreSQL & Power BI)** -- En cours
+**People Analytics : Turnover & Équité Salariale (PostgreSQL & Power BI)** -- En cours
 Audit qualité d'une base RH, création de vues SQL et conception d'un tableau de bord décisionnel sous Power BI.
 
 
@@ -91,9 +93,11 @@ https://souaremaria.github.io/
 
 #  Formation & Expérience Clés
 
-**. Master 2 — Stratégies Économiques, Numérique et Données (SEND)** -- CNAM (En cours)
-**.Titre Professionnel Conceptrice Développeuse D'Applications Web (Bac+3)** -- Stage Développeuse Web chez AALIA.TECH
-**. Licence Ressources Humaines** -- Expérience Assistante de Direction chez HADICO
+**Master 2 — Stratégies Économiques, Numérique et Données (SEND)** -- CNAM (En cours)
+
+**Titre Professionnel Conceptrice Développeuse D'Applications Web (Bac+3)** -- Stage Développeuse Web chez AALIA.TECH
+
+**Licence Ressources Humaines** -- Expérience Assistante de Direction chez HADICO
 
 ---
 
